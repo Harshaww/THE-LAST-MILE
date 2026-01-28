@@ -20,7 +20,7 @@ The goal is to support informed policy and planning decisions using reproducible
 
 ## Project Structure
 ```
-vnew3/
+main
 ├── code/
 │   ├── module1_child_enrollment.py        # Enrollment gap identification
 │   ├── module2_district_clustering.py     # District clustering & playbook generation
