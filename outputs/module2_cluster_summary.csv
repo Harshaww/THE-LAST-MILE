@@ -1,0 +1,5 @@
+Cluster_ID,Cluster_Label,Description,Districts_Count,Total_Children_Affected,Total_Adults,Avg_Child_Ratio,Avg_Enrollments,Avg_Pincodes,Primary_Strategy,Cost_Per_Enrollment_Rs,Implementation_Timeline,Top_States
+0,Rural Dispersed,Low-density rural districts with geographically spread populations,30,179561,17309,0.9093691217875709,6562.333333333333,64.7,Community Health Worker Network,450,6-12 months,"Gujarat, Assam, Andhra Pradesh"
+1,Urban Concentrated,High-density urban districts with concentrated populations,81,268663,35213,0.8805569796627251,3751.5555555555557,13.197530864197532,Hospital & School Partnerships,250,3-6 months,"Assam, Gujarat, Nagaland"
+2,Rural Dispersed,Low-density rural districts with geographically spread populations,34,2802,628,0.7908402510229904,100.88235294117646,4.823529411764706,Community Health Worker Network,450,6-12 months,"Arunachal Pradesh, Mizoram, Nagaland"
+3,Urban Concentrated,High-density urban districts with concentrated populations,14,167858,41044,0.7513369318376931,14921.57142857143,10.857142857142858,Hospital & School Partnerships,250,3-6 months,"Meghalaya, Bihar, Chhattisgarh"

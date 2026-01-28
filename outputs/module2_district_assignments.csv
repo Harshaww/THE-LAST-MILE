@@ -1,0 +1,160 @@
+state,district,cluster,child_ratio,total_enrollments,total_children,unique_pincodes,urbanization,concentration,gap_severity,cluster_label,cluster_description
+Maharashtra,Chhatrapati Sambhajinagar,0,0.7683168316831683,1010,776,40,25.25,0.0251864043290691,0.17968316831683162,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Kamrup Metro,0,0.7788620575587165,6046,4709,41,147.46341463414635,0.14532046937117532,0.16913794244128344,Rural Dispersed,Low-density rural districts with geographically spread populations
+Andhra Pradesh,Sri Potti Sriramulu Nellore,0,0.8122676579925651,1614,1311,69,23.391304347826086,0.02333671672349027,0.1357323420074349,Rural Dispersed,Low-density rural districts with geographically spread populations
+Andhra Pradesh,Tirupati,0,0.8673647469458988,1719,1491,59,29.135593220338983,0.029050951549637584,0.08063525305410113,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Gandhinagar,0,0.8693805309734514,5650,4912,42,134.52380952380952,0.13273816515916836,0.0786194690265486,Rural Dispersed,Low-density rural districts with geographically spread populations
+Karnataka,Bengaluru,0,0.8771142672692059,30980,27173,125,247.84,0.2418460865899546,0.07088573273079402,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Sonitpur,0,0.8942046319451995,9197,8224,44,209.02272727272728,0.20474313051957158,0.05379536805480045,Rural Dispersed,Low-density rural districts with geographically spread populations
+West Bengal,Darjeeling,0,0.8943844787539281,7319,6546,63,116.17460317460318,0.11484044881762508,0.05361552124607183,Rural Dispersed,Low-density rural districts with geographically spread populations
+Andhra Pradesh,Annamayya,0,0.8971596474045054,1021,916,46,22.195652173913043,0.022146496580416074,0.050840352595494576,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Cachar,0,0.9128126070572113,17514,15987,60,291.9,0.28362110008841906,0.03518739294278861,Rural Dispersed,Low-density rural districts with geographically spread populations
+Himachal Pradesh,Kullu,0,0.9144471347861178,1239,1133,27,45.888888888888886,0.04567927178613695,0.03355286521388212,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Anand,0,0.9232091690544413,6980,6444,65,107.38461538461539,0.1062437212700539,0.024790830945558673,Rural Dispersed,Low-density rural districts with geographically spread populations
+Goa,North Goa,0,0.9268833087149188,1354,1255,49,27.632653061224488,0.027556507121138732,0.0211166912850812,Rural Dispersed,Low-density rural districts with geographically spread populations
+West Bengal,Paschim Bardhaman,0,0.927115987460815,1276,1183,83,15.373493975903614,0.015349895822807349,0.020884012539184926,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Kamrup,0,0.9279233133323577,13666,12681,62,220.41935483870967,0.21566566613957514,0.020076686667642285,Rural Dispersed,Low-density rural districts with geographically spread populations
+West Bengal,Kolkata,0,0.9302190908213492,10361,9638,94,110.22340425531915,0.10902172963747461,0.017780909178650717,Rural Dispersed,Low-density rural districts with geographically spread populations
+Kerala,Thrissur,0,0.9314099844435016,7071,6586,168,42.089285714285715,0.04191287740705637,0.016590015556498305,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Kheda,0,0.9316770186335404,7567,7050,55,137.5818181818182,0.13571463160481162,0.0163229813664596,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Sabarkantha,0,0.9337243401759531,5115,4776,45,113.66666666666667,0.11238917636201841,0.014275659824046882,Rural Dispersed,Low-density rural districts with geographically spread populations
+Goa,South Goa,0,0.9344933469805528,977,913,38,25.710526315789473,0.025644592718195584,0.013506653019447201,Rural Dispersed,Low-density rural districts with geographically spread populations
+Kerala,Thiruvananthapuram,0,0.935014257841813,6663,6230,130,51.253846153846155,0.05099249002994651,0.01298574215818693,Rural Dispersed,Low-density rural districts with geographically spread populations
+Uttar Pradesh,Prayagraj,0,0.9364746945898779,2865,2683,44,65.11363636363636,0.0646924006186987,0.011525305410122089,Rural Dispersed,Low-density rural districts with geographically spread populations
+Tamil Nadu,Chengalpattu,0,0.942537909018356,1253,1181,48,26.104166666666668,0.026036201332770906,0.005462090981643963,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Amreli,0,0.9426974143955276,4293,4047,39,110.07692307692308,0.1088784228987073,0.005302585604472387,Rural Dispersed,Low-density rural districts with geographically spread populations
+Karnataka,Mysuru,0,0.9431323091034166,4361,4113,69,63.20289855072464,0.06280594676256299,0.004867690896583343,Rural Dispersed,Low-density rural districts with geographically spread populations
+Maharashtra,Mumbai City,0,0.9433253670194606,2929,2763,35,83.68571428571428,0.0829911965296136,0.004674632980539384,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Kachchh,0,0.9439905396688885,9302,8781,56,166.10714285714286,0.16339306729995678,0.004009460331111492,Rural Dispersed,Low-density rural districts with geographically spread populations
+Gujarat,Rajkot,0,0.9461628588166374,17070,16151,57,299.4736842105263,0.2907660074607798,0.001837141183362534,Rural Dispersed,Low-density rural districts with geographically spread populations
+Punjab,Hoshiarpur,0,0.9472665699080793,4134,3916,53,78.0,0.07739630879142688,0.0007334300919206171,Rural Dispersed,Low-density rural districts with geographically spread populations
+Kerala,Ernakulam,0,0.9475015812776724,6324,5992,135,46.84444444444444,0.04662602740938006,0.0004984187223275871,Rural Dispersed,Low-density rural districts with geographically spread populations
+Meghalaya,Eastern West Khasi Hills,1,0.27995110024449876,818,229,2,409.0,0.39292919588817365,0.6680488997555012,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,Kamrup,1,0.5874125874125874,143,84,1,143.0,0.14098392980380559,0.36058741258741256,Urban Concentrated,High-density urban districts with concentrated populations
+Punjab,Kapurthala,1,0.6744498121309715,3726,2513,24,155.25,0.15287659092587577,0.2735501878690284,Urban Concentrated,High-density urban districts with concentrated populations
+West Bengal,Kalimpong,1,0.7017543859649122,513,360,17,30.176470588235293,0.03008568261657469,0.2462456140350877,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,West Karbi Anglong,1,0.7308917197452229,1884,1377,8,235.5,0.23008157881881688,0.21710828025477702,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Sivasagar,1,0.7511848341232228,422,317,3,140.66666666666666,0.13871540332654,0.19681516587677717,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,North Garo Hills,1,0.7530140110785272,3069,2311,5,613.8,0.5783037178013529,0.19498598892147279,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Sibsagar,1,0.7581293386919985,2737,2075,32,85.53125,0.08480589458289567,0.18987066130800145,Urban Concentrated,High-density urban districts with concentrated populations
+Karnataka,Bengaluru Rural,1,0.7774193548387097,2790,2169,6,465.0,0.44433827042522694,0.17058064516129023,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Dibrugarh,1,0.7887284055508355,7062,5570,29,243.51724137931035,0.23772815102571182,0.1592715944491645,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Tinsukia,1,0.8052242366412213,8384,6751,29,289.1034482758621,0.280980213416269,0.14277576335877862,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Dang,1,0.8142201834862385,872,710,2,436.0,0.4177845917976236,0.13377981651376147,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Jorhat,1,0.8240229179455699,4887,4027,36,135.75,0.13393187479959548,0.12397708205443003,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Dhemaji,1,0.8274163164758731,6901,5710,13,530.8461538461538,0.5040868949094601,0.12058368352412685,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Darrang,1,0.830019749835418,7595,6304,19,399.7368421052632,0.3843720741921607,0.11798025016458191,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Golaghat,1,0.8330291177748805,11505,9584,21,547.8571428571429,0.5194013679149455,0.11497088222511942,Urban Concentrated,High-density urban districts with concentrated populations
+Karnataka,Bengaluru Urban,1,0.8354858282049059,23074,19278,47,490.93617021276594,0.46796221256849885,0.11251417179509404,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Charaideo,1,0.8368376787216149,1189,995,11,108.0909090909091,0.10693503853798488,0.1111623212783851,Urban Concentrated,High-density urban districts with concentrated populations
+Mizoram,Saiha,1,0.8447488584474886,657,555,3,219.0,0.21430668362853508,0.10325114155251136,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Chhotaudepur,1,0.8565863160457755,4107,3518,18,228.16666666666666,0.22307679773175385,0.09141368395422445,Urban Concentrated,High-density urban districts with concentrated populations
+Andhra Pradesh,Spsr Nellore,1,0.8612001832340815,2183,1880,14,155.92857142857142,0.15353452944444834,0.08679981676591841,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Karbi Anglong,1,0.8665350931293944,8107,7025,25,324.28,0.3140945421859926,0.08146490687060559,Urban Concentrated,High-density urban districts with concentrated populations
+Delhi,New Delhi,1,0.8674404398289554,1637,1420,9,181.88888888888889,0.17863963246286982,0.0805595601710446,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,North Cachar Hills,1,0.8705103969754253,1058,921,7,151.14285714285714,0.1488924540516198,0.07748960302457464,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Udalguri,1,0.8718510405257394,4565,3980,30,152.16666666666666,0.1498859028450413,0.07614895947426059,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Dahod,1,0.8784851080026643,10509,9232,16,656.8125,0.6163311027570392,0.06951489199733563,Urban Concentrated,High-density urban districts with concentrated populations
+West Bengal,Alipurduar,1,0.8807514293493057,3673,3235,25,146.92,0.14479270556976898,0.06724857065069423,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Kokrajhar,1,0.8876111954870904,4609,4091,20,230.45,0.22525890845466232,0.06038880451290951,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Dima Hasao,1,0.888,250,222,5,50.0,0.04975124378109452,0.05999999999999994,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Baksa,1,0.8918626655852934,3699,3299,24,154.125,0.15178560437260719,0.056137334414706586,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Noklak,1,0.8926553672316384,354,316,1,354.0,0.34189685145837356,0.055344632768361546,Urban Concentrated,High-density urban districts with concentrated populations
+Mizoram,Lunglei,1,0.9049586776859504,726,657,10,72.6,0.07207672299108472,0.04304132231404956,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Banaskantha,1,0.9058179723502304,17360,15725,27,642.9629629629629,0.604120267260579,0.04218202764976953,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Shamator,1,0.9068825910931174,247,224,1,247.0,0.24104615985166392,0.041117408906882535,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Lakhimpur,1,0.9099874982636478,7199,6551,17,423.47058823529414,0.4062664010519247,0.03801250173635218,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Devbhumi Dwarka,1,0.9104417670682731,2490,2267,19,131.05263157894737,0.12935736921398516,0.03755823293172689,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Mokokchung,1,0.9122448979591836,490,447,8,61.25,0.060877127593489865,0.03575510204081633,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Dimapur,1,0.9136420525657072,3196,2920,8,399.5,0.3841530842828982,0.03435794743429277,Urban Concentrated,High-density urban districts with concentrated populations
+West Bengal,24 Paraganas North,1,0.916707336912315,6147,5635,23,267.2608695652174,0.2603039632093569,0.03129266308768497,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Morbi,1,0.9184157921039481,8004,7351,12,667.0,0.6252929595950125,0.029584207896051873,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Goalpara,1,0.9194786825621337,9898,9101,14,707.0,0.660315681329971,0.028521317437866234,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Patan,1,0.9201516672242668,8967,8251,23,389.8695652173913,0.3752400959128248,0.027848332775733176,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Chirang,1,0.921146953405018,3348,3084,14,239.14285714285714,0.2335574964422245,0.026853046594982,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Marigaon,1,0.9214265280823877,10487,9663,15,699.1333333333333,0.6534485659274583,0.02657347191761228,Urban Concentrated,High-density urban districts with concentrated populations
+Haryana,Gurugram,1,0.9214719271623673,2636,2429,4,659.0,0.6182568721268412,0.0265280728376327,Urban Concentrated,High-density urban districts with concentrated populations
+Mizoram,Champhai,1,0.9218884120171674,1165,1074,6,194.16666666666666,0.19046840513365487,0.02611158798283253,Urban Concentrated,High-density urban districts with concentrated populations
+Sikkim,West Sikkim,1,0.9221556886227545,501,462,3,167.0,0.164256909609521,0.02584431137724541,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Mon,1,0.9230769230769231,2223,2052,4,555.75,0.5264903014944461,0.024923076923076826,Urban Concentrated,High-density urban districts with concentrated populations
+Maharashtra,Ahmednagar,1,0.9239130434782609,368,340,2,184.0,0.18067556952081698,0.02408695652173909,Urban Concentrated,High-density urban districts with concentrated populations
+Maharashtra,Chatrapati Sambhaji Nagar,1,0.9241706161137441,211,195,3,70.33333333333333,0.06984211048955678,0.023829383886255884,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Porbandar,1,0.9281460897181422,2519,2338,15,167.93333333333334,0.16515975058845128,0.01985391028185779,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Panch Mahals,1,0.9286733238231099,1402,1302,15,93.46666666666667,0.09260115454221213,0.0193266761768901,Urban Concentrated,High-density urban districts with concentrated populations
+Chhattisgarh,Gaurella Pendra Marwahi,1,0.9287894201424212,983,913,3,327.6666666666667,0.31727076138527577,0.01921057985757879,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Bongaigaon,1,0.9291338582677166,3175,2950,13,244.23076923076923,0.23840810963018588,0.018866141732283404,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Peren,1,0.9312242090784044,1454,1354,5,290.8,0.28258250087456754,0.016775790921595535,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Tapi,1,0.9317359855334539,2212,2061,25,88.48,0.08770399505178184,0.016264014466546017,Urban Concentrated,High-density urban districts with concentrated populations
+Punjab,S.A.S Nagar,1,0.9319148936170213,705,657,1,705.0,0.6585707613264828,0.016085106382978664,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Kohima,1,0.9339913633559531,1621,1514,9,180.11111111111111,0.17692450420755068,0.014008636644046835,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Gir Somnath,1,0.9348243928009785,5723,5350,18,317.94444444444446,0.30814707925243506,0.013175607199021444,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Sabar Kantha,1,0.9355765285186705,2437,2280,28,87.03571428571429,0.08628472898380878,0.012423471481329496,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Zunheboto,1,0.938239159001314,761,714,6,126.83333333333333,0.1252448116390448,0.009760840998685905,Urban Concentrated,High-density urban districts with concentrated populations
+Mizoram,Lawngtlai,1,0.940925700365408,1642,1545,5,328.4,0.3179582510359784,0.007074299634591941,Urban Concentrated,High-density urban districts with concentrated populations
+Karnataka,Ramanagara,1,0.9411764705882353,204,192,1,204.0,0.199921599372795,0.006823529411764673,Urban Concentrated,High-density urban districts with concentrated populations
+Madhya Pradesh,Shivpuri,1,0.9413703790911232,12741,11994,21,606.7142857142857,0.5720096434872789,0.006629620908876754,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Botad,1,0.9419748897183576,2947,2776,18,163.72222222222223,0.16108490437121134,0.006025110281642321,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Banas Kantha,1,0.9420654911838791,13498,12716,25,539.92,0.5122619526523919,0.005934508816120898,Urban Concentrated,High-density urban districts with concentrated populations
+Mizoram,Aizawl,1,0.9423984891406988,1059,998,18,58.833333333333336,0.058489221745397904,0.005601510859301162,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Kiphire,1,0.9427312775330396,908,856,3,302.6666666666667,0.2937750744143911,0.005268722466960307,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Biswanath,1,0.9428141459744168,1329,1253,16,83.0625,0.08237824569668194,0.0051858540255831365,Urban Concentrated,High-density urban districts with concentrated populations
+Assam,Hailakandi,1,0.9442452491932593,5578,5267,21,265.6190476190476,0.2587462542560001,0.003754750806740703,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,The Dangs,1,0.9442771084337349,1328,1254,5,265.6,0.2587281795511222,0.003722891566265041,Urban Concentrated,High-density urban districts with concentrated populations
+Chhattisgarh,Sukma,1,0.945387792565397,2179,2060,4,544.75,0.5166077906066999,0.0026122074346029978,Urban Concentrated,High-density urban districts with concentrated populations
+Sikkim,South Sikkim,1,0.9455337690631809,459,434,6,76.5,0.07591921798243438,0.0024662309368190805,Urban Concentrated,High-density urban districts with concentrated populations
+Tamil Nadu,Kanchipuram,1,0.9457364341085271,387,366,4,96.75,0.09582291331369006,0.0022635658914728074,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Surendranagar,1,0.9459084604715673,1442,1364,16,90.125,0.089320003468738,0.002091539528432662,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Longleng,1,0.9460067491563554,889,841,3,296.3333333333333,0.287804720126906,0.001993250843644545,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Wokha,1,0.946236559139785,558,528,4,139.5,0.1375807485576212,0.0017634408602149598,Urban Concentrated,High-density urban districts with concentrated populations
+Nagaland,Tuensang,1,0.9468017732742242,1579,1495,6,263.1666666666667,0.25641858425762026,0.0011982267257757417,Urban Concentrated,High-density urban districts with concentrated populations
+Andhra Pradesh,Visakhapatanam,1,0.9469026548672567,226,214,1,226.0,0.22100528065714847,0.0010973451327432882,Urban Concentrated,High-density urban districts with concentrated populations
+Madhya Pradesh,Alirajpur,1,0.9473609129814551,7010,6641,10,701.0,0.6550789645827493,0.0006390870185448705,Urban Concentrated,High-density urban districts with concentrated populations
+Gujarat,Panchmahals,1,0.947603121516165,6279,5950,29,216.51724137931035,0.21192862133327034,0.0003968784838349615,Urban Concentrated,High-density urban districts with concentrated populations
+100000,100000,2,0.0045871559633027525,218,1,1,218.0,0.2133489919749462,0.9434128440366972,Rural Dispersed,Low-density rural districts with geographically spread populations
+Mizoram,Khawzawl,2,0.3333333333333333,36,12,2,18.0,0.017967658215212616,0.6146666666666667,Rural Dispersed,Low-density rural districts with geographically spread populations
+Sikkim,Namchi,2,0.4166666666666667,24,10,4,6.0,0.005996402158704777,0.5313333333333332,Rural Dispersed,Low-density rural districts with geographically spread populations
+Mizoram,Saitual,2,0.4166666666666667,12,5,2,6.0,0.005996402158704777,0.5313333333333332,Rural Dispersed,Low-density rural districts with geographically spread populations
+Sikkim,Mangan,2,0.6666666666666666,3,2,2,1.5,0.0014997750337449383,0.2813333333333333,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Leparada,2,0.6666666666666666,3,2,1,3.0,0.0029991002699190244,0.2813333333333333,Rural Dispersed,Low-density rural districts with geographically spread populations
+Nagaland,Tseminyu,2,0.6875,32,22,1,32.0,0.03189792663476874,0.26049999999999995,Rural Dispersed,Low-density rural districts with geographically spread populations
+Madhya Pradesh,Pandhurna,2,0.7142857142857143,98,70,8,12.25,0.012235012110165049,0.23371428571428565,Rural Dispersed,Low-density rural districts with geographically spread populations
+Nagaland,Chumukedima,2,0.7282608695652174,184,134,5,36.8,0.03666507253307827,0.21973913043478255,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Pakke Kessang,2,0.75,4,3,1,4.0,0.003998400639744102,0.19799999999999995,Rural Dispersed,Low-density rural districts with geographically spread populations
+Rajasthan,Deeg,2,0.8032786885245902,61,49,9,6.777777777777778,0.006773187062102354,0.1447213114754098,Rural Dispersed,Low-density rural districts with geographically spread populations
+Maharashtra,Dharashiv,2,0.8125,144,117,20,7.2,0.0071948197297945484,0.13549999999999995,Rural Dispersed,Low-density rural districts with geographically spread populations
+Dadra and Nagar Haveli and Daman and Diu,Diu,2,0.8181818181818182,22,18,3,7.333333333333333,0.007327959496369329,0.12981818181818172,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Kurung Kumey,2,0.84,75,63,1,75.0,0.07444168734491315,0.10799999999999998,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Shi-yomi,2,0.8571428571428571,35,30,1,35.0,0.03487792725460887,0.09085714285714286,Rural Dispersed,Low-density rural districts with geographically spread populations
+Dadra and Nagar Haveli and Daman and Diu,Daman,2,0.8571428571428571,63,54,2,31.5,0.03140108657728156,0.09085714285714286,Rural Dispersed,Low-density rural districts with geographically spread populations
+Tripura,Khowai,2,0.8702064896755162,339,295,5,67.8,0.06734341166888497,0.07779351032448378,Rural Dispersed,Low-density rural districts with geographically spread populations
+Mizoram,Kolasib,2,0.8727272727272727,275,240,8,34.375,0.03425724073497353,0.07527272727272727,Rural Dispersed,Low-density rural districts with geographically spread populations
+Nagaland,Meluri,2,0.8823529411764706,17,15,1,17.0,0.016971149046620747,0.06564705882352939,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Lower Siang,2,0.9032258064516129,31,28,3,10.333333333333334,0.010322666577869535,0.044774193548387076,Rural Dispersed,Low-density rural districts with geographically spread populations
+Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli,2,0.9090909090909091,88,80,4,22.0,0.021951706246258227,0.03890909090909089,Rural Dispersed,Low-density rural districts with geographically spread populations
+Ladakh,Leh,2,0.912,125,114,6,20.833333333333332,0.020790020790020788,0.03599999999999992,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Upper Subansiri,2,0.916083916083916,143,131,1,143.0,0.14098392980380559,0.031916083916083915,Rural Dispersed,Low-density rural districts with geographically spread populations
+Delhi,South East Delhi,2,0.9166666666666666,60,55,1,60.0,0.059642147117296214,0.031333333333333324,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Anjaw,2,0.918918918918919,37,34,1,37.0,0.03686360466274783,0.029081081081080984,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,East Kameng,2,0.9226519337016574,181,167,2,90.5,0.08968832069768594,0.02534806629834252,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Bajali,2,0.9310344827586207,29,27,9,3.2222222222222223,0.003221184285063702,0.01696551724137929,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,Kamle,2,0.9333333333333333,30,28,1,30.0,0.029910269192422727,0.014666666666666606,Rural Dispersed,Low-density rural districts with geographically spread populations
+Assam,Sribhumi,2,0.9349112426035503,169,158,24,7.041666666666667,0.0070367116488805805,0.013088757396449657,Rural Dispersed,Low-density rural districts with geographically spread populations
+Arunachal Pradesh,West Kameng,2,0.935251798561151,278,260,7,39.714285714285715,0.03955718717094966,0.012748201438848916,Rural Dispersed,Low-density rural districts with geographically spread populations
+Nagaland,Niuland,2,0.9354838709677419,31,29,3,10.333333333333334,0.010322666577869535,0.012516129032258072,Rural Dispersed,Low-density rural districts with geographically spread populations
+Madhya Pradesh,Niwari,2,0.9366197183098591,142,133,9,15.777777777777779,0.01575292316567194,0.011380281690140825,Rural Dispersed,Low-density rural districts with geographically spread populations
+Mizoram,Serchhip,2,0.9411764705882353,102,96,5,20.4,0.02035846872380344,0.006823529411764673,Rural Dispersed,Low-density rural districts with geographically spread populations
+Sikkim,East Sikkim,2,0.943952802359882,339,320,11,30.818181818181817,0.03072349758471619,0.004047197640117961,Rural Dispersed,Low-density rural districts with geographically spread populations
+Meghalaya,Ri Bhoi,3,0.6377309840996992,9308,5936,10,930.8,0.8515387711786877,0.31026901590030076,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,East Jaintia Hills,3,0.650107149814923,5133,3337,5,1026.6,0.9310213483757459,0.29789285018507694,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,East Khasi Hills,3,0.6547271970012495,28812,18864,30,960.4,0.8762453925039231,0.29327280299875047,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,West Khasi Hills,3,0.6659957227324191,15898,10588,5,3179.6,2.412516313089927,0.2820042772675808,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,South Garo Hills,3,0.6743976581850935,4441,2995,5,888.2,0.8157454859389062,0.2736023418149065,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,South West Khasi Hills,3,0.6767266395821242,3446,2332,3,1148.6666666666667,1.0303175267595528,0.27127336041787575,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,West Jaintia Hills,3,0.6785714285714286,11816,8018,4,2954.0,2.2803767176161807,0.26942857142857135,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,West Garo Hills,3,0.714015748031496,15875,11335,11,1443.1818181818182,1.2611717974180736,0.23398425196850392,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,East Garo Hills,3,0.7233972240581625,6052,4378,6,1008.6666666666666,0.916247804759886,0.22460277594183742,Urban Concentrated,High-density urban districts with concentrated populations
+Chhattisgarh,Bijapur,3,0.797441998810232,6724,5362,6,1120.6666666666667,1.0077333493195852,0.15055800118976792,Urban Concentrated,High-density urban districts with concentrated populations
+Meghalaya,South West Garo Hills,3,0.8218321226795803,4956,4073,5,991.2,0.9018123589780916,0.12616787732041967,Urban Concentrated,High-density urban districts with concentrated populations
+Bihar,Sitamarhi,3,0.936138473195681,42232,39535,25,1689.28,1.4451531659777164,0.011861526804318956,Urban Concentrated,High-density urban districts with concentrated populations
+Uttar Pradesh,Bahraich,3,0.9414306777162031,39338,37034,25,1573.52,1.359586366118519,0.006569322283796808,Urban Concentrated,High-density urban districts with concentrated populations
+Bihar,Purbi Champaran,3,0.9462040212494116,14871,14071,12,1239.25,1.10260915986387,0.001795978750588345,Urban Concentrated,High-density urban districts with concentrated populations

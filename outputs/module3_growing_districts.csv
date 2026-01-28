@@ -1,0 +1,136 @@
+state,district,age_0_5,age_5_17,age_18_greater,total_enrollments,total_demo_updates,total_bio_updates,total_updates,saturation_score,maturity_level
+100000,100000,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Andaman & Nicobar Islands,Nicobars,1.0,0.0,0.0,1.0,4.0,2.0,6.0,3.0,Growing (1-5x)
+Andhra Pradesh,Spsr Nellore,1167.0,713.0,303.0,2183.0,0.0,0.0,0.0,0.0,
+Andhra Pradesh,Visakhapatanam,186.0,28.0,12.0,226.0,0.0,0.0,0.0,0.0,
+Arunachal Pradesh,Longding,141.0,719.0,37.0,897.0,1485.0,2599.0,4084.0,4.547884187082405,Growing (1-5x)
+Assam,Dima Hasao,119.0,103.0,28.0,250.0,280.0,25.0,305.0,1.2151394422310757,Growing (1-5x)
+Assam,Golaghat,5537.0,4047.0,1921.0,11505.0,27924.0,20154.0,48078.0,4.178515557100643,Growing (1-5x)
+Assam,Sivasagar,204.0,113.0,105.0,422.0,0.0,0.0,0.0,0.0,
+Assam,West Karbi Anglong,390.0,987.0,507.0,1884.0,1451.0,3392.0,4843.0,2.5692307692307694,Growing (1-5x)
+BALANAGAR,IDPL COLONY,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Bihar,Aurangabad(BH),5.0,3.0,0.0,8.0,24.0,10.0,34.0,3.7777777777777777,Growing (1-5x)
+Bihar,Pashchim Champaran,5060.0,10737.0,562.0,16359.0,1120.0,353.0,1473.0,0.09003667481662592,Emerging (<1x)
+Bihar,Purbi Champaran,4000.0,10071.0,800.0,14871.0,0.0,0.0,0.0,0.0,
+Chhattisgarh,Gaurella Pendra Marwahi,623.0,290.0,70.0,983.0,0.0,0.0,0.0,0.0,
+Darbhanga,Near University Thana,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Delhi,North East   *,2.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,
+Goa,Bicholim,0.0,0.0,0.0,0.0,4.0,0.0,4.0,4.0,Growing (1-5x)
+Gujarat,Ahmadabad,4105.0,2322.0,240.0,6667.0,7760.0,15682.0,23442.0,3.515596880623875,Growing (1-5x)
+Gujarat,Banas Kantha,5997.0,6719.0,782.0,13498.0,473.0,547.0,1020.0,0.07556115267797614,Emerging (<1x)
+Gujarat,Dang,531.0,179.0,162.0,872.0,0.0,0.0,0.0,0.0,
+Gujarat,Dohad,5003.0,7330.0,670.0,13003.0,5212.0,15716.0,20928.0,1.6093509689326362,Growing (1-5x)
+Gujarat,Panch Mahals,858.0,444.0,100.0,1402.0,417.0,327.0,744.0,0.5302922309337135,Emerging (<1x)
+Gujarat,Sabar Kantha,1083.0,1197.0,157.0,2437.0,643.0,617.0,1260.0,0.51681706316653,Emerging (<1x)
+Gujarat,Surendranagar,771.0,593.0,78.0,1442.0,913.0,527.0,1440.0,0.997920997920998,Emerging (<1x)
+Haryana,Akhera,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Haryana,Gurugram,1804.0,625.0,207.0,2636.0,0.0,0.0,0.0,0.0,
+Haryana,Jhajjar *,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,
+Haryana,Nuh,1251.0,213.0,42.0,1506.0,0.0,0.0,0.0,0.0,
+Jaipur,Near meera hospital,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Jammu & Kashmir,Anantnag,3.0,1.0,0.0,4.0,11.0,7.0,18.0,3.6,Growing (1-5x)
+Jammu & Kashmir,Bandipur,2.0,0.0,0.0,2.0,0.0,1.0,1.0,0.3333333333333333,Emerging (<1x)
+Jammu & Kashmir,Baramula,43.0,4.0,0.0,47.0,105.0,69.0,174.0,3.625,Growing (1-5x)
+Jammu & Kashmir,Doda,2.0,0.0,0.0,2.0,5.0,4.0,9.0,3.0,Growing (1-5x)
+Jammu & Kashmir,Kargil,2.0,2.0,0.0,4.0,11.0,2.0,13.0,2.6,Growing (1-5x)
+Jammu & Kashmir,Kupwara,8.0,1.0,0.0,9.0,7.0,3.0,10.0,1.0,Emerging (<1x)
+Jammu & Kashmir,Leh (ladakh),3.0,0.0,0.0,3.0,7.0,11.0,18.0,4.5,Growing (1-5x)
+Jammu & Kashmir,Pulwama,4.0,0.0,0.0,4.0,1.0,2.0,3.0,0.6,Emerging (<1x)
+Jammu & Kashmir,Udhampur,2.0,0.0,0.0,2.0,3.0,8.0,11.0,3.6666666666666665,Growing (1-5x)
+Jammu And Kashmir,Doda,261.0,260.0,17.0,538.0,0.0,0.0,0.0,0.0,
+Jammu And Kashmir,Shopian,308.0,84.0,20.0,412.0,0.0,0.0,0.0,0.0,
+Jammu and Kashmir,?,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Jammu and Kashmir,Bandipur,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Jammu and Kashmir,Poonch,0.0,0.0,0.0,0.0,3.0,1.0,4.0,4.0,Growing (1-5x)
+Jammu and Kashmir,punch,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,
+Jammu and Kashmir,udhampur,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Jharkhand,Bokaro *,2.0,0.0,0.0,2.0,0.0,3.0,3.0,1.0,Emerging (<1x)
+Jharkhand,East Singhbum,848.0,546.0,53.0,1447.0,0.0,0.0,0.0,0.0,
+Karnataka,Bengaluru Rural,1439.0,730.0,621.0,2790.0,79.0,10.0,89.0,0.03188821211035471,Emerging (<1x)
+Karnataka,Bengaluru Urban,12111.0,7167.0,3796.0,23074.0,0.0,0.0,0.0,0.0,
+Karnataka,Bijapur(KAR),3.0,0.0,0.0,3.0,1.0,13.0,14.0,3.5,Growing (1-5x)
+Karnataka,Chamarajanagar *,23.0,0.0,0.0,23.0,56.0,62.0,118.0,4.916666666666667,Growing (1-5x)
+Karnataka,Ramanagara,168.0,24.0,12.0,204.0,0.0,0.0,0.0,0.0,
+Karnataka,Udupi *,2.0,0.0,0.0,2.0,1.0,3.0,4.0,1.3333333333333333,Growing (1-5x)
+Madanapalle,Kadiri Road,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Madhya Pradesh,Ashoknagar,1594.0,1323.0,94.0,3011.0,0.0,0.0,0.0,0.0,
+Maharashtra,Ahmednagar,182.0,158.0,28.0,368.0,0.0,0.0,0.0,0.0,
+Maharashtra,Dist : Thane,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Manipur,Kangpokpi,0.0,0.0,0.0,0.0,3.0,0.0,3.0,3.0,Growing (1-5x)
+Meghalaya,East Garo Hills,1012.0,3366.0,1674.0,6052.0,6345.0,2724.0,9069.0,1.4982653229803404,Growing (1-5x)
+Meghalaya,East Jaintia Hills,983.0,2354.0,1796.0,5133.0,3394.0,2782.0,6176.0,1.2029606544604596,Growing (1-5x)
+Meghalaya,East Khasi Hills,4258.0,14606.0,9948.0,28812.0,16360.0,21004.0,37364.0,1.2967757609412418,Growing (1-5x)
+Meghalaya,Eastern West Khasi Hills,3.0,226.0,589.0,818.0,306.0,8.0,314.0,0.3833943833943834,Emerging (<1x)
+Meghalaya,Kamrup,13.0,71.0,59.0,143.0,0.0,0.0,0.0,0.0,
+Meghalaya,North Garo Hills,457.0,1854.0,758.0,3069.0,3832.0,1243.0,5075.0,1.6530944625407167,Growing (1-5x)
+Meghalaya,Ri Bhoi,1338.0,4598.0,3372.0,9308.0,8216.0,4524.0,12740.0,1.3685680524223869,Growing (1-5x)
+Meghalaya,South Garo Hills,568.0,2427.0,1446.0,4441.0,4004.0,1285.0,5289.0,1.1906798739306619,Growing (1-5x)
+Meghalaya,South West Garo Hills,2417.0,1656.0,883.0,4956.0,7182.0,4915.0,12097.0,2.4403873310470043,Growing (1-5x)
+Meghalaya,South West Khasi Hills,789.0,1543.0,1114.0,3446.0,4740.0,3432.0,8172.0,2.370757180156658,Growing (1-5x)
+Meghalaya,West Garo Hills,4545.0,6790.0,4540.0,15875.0,14970.0,33470.0,48440.0,3.051146384479718,Growing (1-5x)
+Meghalaya,West Jaintia Hills,2382.0,5636.0,3798.0,11816.0,7460.0,6177.0,13637.0,1.154015401540154,Growing (1-5x)
+Meghalaya,West Khasi Hills,2410.0,8178.0,5310.0,15898.0,10544.0,6054.0,16598.0,1.0439650292471225,Growing (1-5x)
+Mizoram,Khawzawl,5.0,7.0,24.0,36.0,35.0,8.0,43.0,1.162162162162162,Growing (1-5x)
+Nagaland,Longleng,205.0,636.0,48.0,889.0,820.0,2674.0,3494.0,3.9258426966292137,Growing (1-5x)
+Nagaland,Noklak,70.0,246.0,38.0,354.0,447.0,747.0,1194.0,3.363380281690141,Growing (1-5x)
+Nagaland,Peren,511.0,843.0,100.0,1454.0,1804.0,4584.0,6388.0,4.390378006872853,Growing (1-5x)
+Nagaland,Shamator,3.0,221.0,23.0,247.0,433.0,170.0,603.0,2.431451612903226,Growing (1-5x)
+Nagpur,Near Uday nagar NIT garden,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Odisha,Anugal,1.0,2.0,0.0,3.0,11.0,4.0,15.0,3.75,Growing (1-5x)
+Odisha,BALANGIR,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Odisha,Balianta,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Odisha,Bhadrak(R),0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Odisha,Nabarangpur,327.0,103.0,12.0,442.0,0.0,0.0,0.0,0.0,
+Orissa,Anugul  *,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Orissa,Baleswar,2.0,1.0,0.0,3.0,6.0,11.0,17.0,4.25,Growing (1-5x)
+Orissa,Baudh,4.0,0.0,0.0,4.0,4.0,5.0,9.0,1.8,Growing (1-5x)
+Orissa,Debagarh,7.0,0.0,0.0,7.0,7.0,5.0,12.0,1.5,Growing (1-5x)
+Orissa,Jajapur  *,0.0,0.0,0.0,0.0,3.0,0.0,3.0,3.0,Growing (1-5x)
+Orissa,Kalahandi,11.0,0.0,0.0,11.0,18.0,14.0,32.0,2.6666666666666665,Growing (1-5x)
+Orissa,Kendrapara *,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,
+Orissa,Khorda,1.0,1.0,0.0,2.0,5.0,4.0,9.0,3.0,Growing (1-5x)
+Orissa,Khordha  *,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Orissa,Mayurbhanj,31.0,1.0,0.0,32.0,50.0,67.0,117.0,3.5454545454545454,Growing (1-5x)
+Orissa,Nuapada,2.0,0.0,0.0,2.0,2.0,2.0,4.0,1.3333333333333333,Growing (1-5x)
+Orissa,Sundergarh,0.0,1.0,0.0,1.0,1.0,2.0,3.0,1.5,Growing (1-5x)
+Punjab,S.A.S Nagar,493.0,164.0,48.0,705.0,0.0,0.0,0.0,0.0,
+Puttenahalli,5th cross,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Raja Annamalai Puram,Near Dhyana Ashram,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Rajasthan,Jalore,298.0,183.0,13.0,494.0,1036.0,20.0,1056.0,2.1333333333333333,Growing (1-5x)
+Tamil Nadu,Kanchipuram,277.0,89.0,21.0,387.0,8.0,9.0,17.0,0.04381443298969072,Emerging (<1x)
+Tamil Nadu,Namakkal   *,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,
+Tamil Nadu,Tiruvarur,1.0,0.0,0.0,1.0,2.0,3.0,5.0,2.5,Growing (1-5x)
+Tamil Nadu,Tuticorin,1.0,1.0,0.0,2.0,4.0,6.0,10.0,3.3333333333333335,Growing (1-5x)
+Tamilnadu,Chennai,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Telangana,Medchal Malkajgiri,409.0,265.0,30.0,704.0,0.0,0.0,0.0,0.0,
+Telangana,Medchalâmalkajgiri,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Telangana,Ranga Reddy,181.0,93.0,10.0,284.0,0.0,0.0,0.0,0.0,
+The Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,548.0,141.0,27.0,716.0,0.0,0.0,0.0,0.0,
+Uttar Pradesh,Auraiya *,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Uttar Pradesh,Baghpat *,0.0,0.0,0.0,0.0,3.0,0.0,3.0,3.0,Growing (1-5x)
+Uttar Pradesh,Barabanki,1401.0,922.0,52.0,2375.0,4960.0,4224.0,9184.0,3.8653198653198655,Growing (1-5x)
+Uttar Pradesh,Bulandshahar,115.0,70.0,0.0,185.0,663.0,220.0,883.0,4.747311827956989,Growing (1-5x)
+Uttar Pradesh,Chandauli *,0.0,0.0,0.0,0.0,1.0,1.0,2.0,2.0,Growing (1-5x)
+Uttar Pradesh,Chitrakoot *,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Uttar Pradesh,Gautam Buddha Nagar *,0.0,0.0,0.0,0.0,0.0,2.0,2.0,2.0,Growing (1-5x)
+Uttar Pradesh,Jyotiba Phule Nagar *,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,Emerging (<1x)
+Uttar Pradesh,Kushi Nagar,779.0,777.0,14.0,1570.0,0.0,0.0,0.0,0.0,
+Uttar Pradesh,Mahoba *,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Uttar Pradesh,Mahrajganj,10.0,9.0,0.0,19.0,44.0,25.0,69.0,3.45,Growing (1-5x)
+Uttar Pradesh,Sant Ravidas Nagar Bhadohi,37.0,47.0,0.0,84.0,297.0,110.0,407.0,4.788235294117647,Growing (1-5x)
+Uttar Pradesh,Shravasti,867.0,1570.0,98.0,2535.0,0.0,0.0,0.0,0.0,
+Uttar Pradesh,Siddharth Nagar,1603.0,2586.0,152.0,4341.0,0.0,0.0,0.0,0.0,
+Uttaranchal,Almora,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Uttaranchal,Garhwal,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,Emerging (<1x)
+Uttaranchal,Tehri Garhwal,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+Uttaranchal,Udham Singh Nagar *,0.0,0.0,0.0,0.0,3.0,0.0,3.0,3.0,Growing (1-5x)
+West Bengal,24 Paraganas North,3177.0,2458.0,512.0,6147.0,0.0,0.0,0.0,0.0,
+West Bengal,24 Paraganas South,364.0,104.0,22.0,490.0,0.0,0.0,0.0,0.0,
+West Bengal,Burdwan,2.0,0.0,0.0,2.0,0.0,5.0,5.0,1.6666666666666667,Growing (1-5x)
+West Bengal,Coochbehar,2140.0,2087.0,183.0,4410.0,0.0,0.0,0.0,0.0,
+West Bengal,Dinajpur Dakshin,707.0,256.0,34.0,997.0,0.0,0.0,0.0,0.0,
+West Bengal,Dinajpur Uttar,6478.0,4859.0,334.0,11671.0,0.0,0.0,0.0,0.0,
+West Bengal,Medinipur West,325.0,300.0,20.0,645.0,0.0,0.0,0.0,0.0,
+West Bengal,Naihati Anandabazar,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,Growing (1-5x)
+West Bengal,east midnapore,0.0,0.0,0.0,0.0,1.0,1.0,2.0,2.0,Growing (1-5x)
+West Bengli,Hooghly,0.0,0.0,0.0,0.0,3.0,0.0,3.0,3.0,Growing (1-5x)
